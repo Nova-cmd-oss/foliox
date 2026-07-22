@@ -2,8 +2,6 @@
 
 An AI-powered portfolio generator that creates beautiful developer portfolios from any GitHub profile. It fetches your projects, generates AI-written content, and builds a responsive portfolio ready to share.
 
-Live : https://www.foliox.site/
-
 ## ✨ Features
 
 * Generate portfolios from any GitHub username
